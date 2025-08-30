@@ -1,0 +1,56 @@
+name: cyphermask
+description: >
+  End-to-end messaging toolkit for Flutter/Dart with X25519 key exchange,
+  Ed25519 authentication, HKDF, and AEAD (XChaCha20-Poly1305 / AES-GCM),
+  including a simple ratchet for forward secrecy.
+version: 0.0.1
+
+repository: https://github.com/edoardogin/cyphermask
+issue_tracker: https://github.com/edoardogin/cyphermask/issues
+homepage: https://github.com/edoardogin/cyphermask
+
+topics:
+  - crypto
+  - e2ee
+  - ratchet
+  - x25519
+  - ed25519
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+platforms:
+  android:
+  ios:
+  web:
+  linux:
+  macos:
+  windows:
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cryptography: ^2.7.0
+  cryptography_flutter: ^2.3.2
+
+  meta: ^1.11.0
+  collection: ^1.18.0
+
+  flutter_secure_storage: ^9.0.0
+
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  test: ^1.25.0
+  mocktail: ^1.0.3
+
+  build_runner: ^2.4.8
+  json_serializable: ^6.7.1
+  benchmark_harness: ^2.0.0
+
+flutter:
